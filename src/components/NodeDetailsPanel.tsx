@@ -42,6 +42,7 @@ export default function NodeDetailsPanel() {
             updateNode(selectedNode.id, { title, note });
             setIsDirty(false);
         }
+        setSelectedNode(null);
     };
 
     const handleDelete = () => {

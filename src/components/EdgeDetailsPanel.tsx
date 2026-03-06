@@ -39,7 +39,8 @@ export default function EdgeDetailsPanel() {
     }, [selectedEdge]);
 
     if (!selectedEdge) {
-        return null; // When no edge selected, we rely on the parent layout or NodeDetailsPanel to fill space
+        return null;
+        // When no edge selected, we rely on the parent layout or NodeDetailsPanel to fill space
     }
 
     const handleLabelChange = (e: React.ChangeEvent<HTMLInputElement>) => {
@@ -52,6 +53,7 @@ export default function EdgeDetailsPanel() {
             updateEdge(selectedEdge.id, label);
             setIsDirty(false);
         }
+        setSelectedEdge(null);
     };
 
     const handleDelete = () => {
